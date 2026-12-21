@@ -35,13 +35,13 @@
                         label = "Lower";
 // -----------------------------------------------------------------------------------------
 // |      |  1  |  2  |  3  |  4  |  5  |   |  6  |  7  |  8  |  9  |  0  | DEL  |
-// |      |     |  `  |  -  |  =  |     |   |     |     |     |     |  ;  |  '   |
+// |      |     |  `  |  -  |  =  |     |   | MUTE| VOL+| VOL-|     |  ;  |  '   |
 // |      |     |  \  |  {  |  }  |     |   |     |     |  ,  |  .  |  /  |      |
 //                    |     |     |     |   |     |     |     |
                         bindings = <
-   &trans &kp N1 &kp N2    &kp N3    &kp N4    &kp N5   &kp N6 &kp N7 &kp N8     &kp N9  &kp N0   &kp DEL
-   &trans &trans &kp GRAVE &kp MINUS &kp EQUAL &trans   &trans &trans &trans     &trans  &kp SEMI &kp SQT
-   &trans &trans &kp BSLH  &kp LBRC  &kp RBRC  &trans   &trans &trans &kp COMMA &kp DOT &kp FSLH &trans
+   &trans &kp N1 &kp N2    &kp N3    &kp N4    &kp N5   &kp N6      &kp N7        &kp N8        &kp N9  &kp N0   &kp DEL
+   &trans &trans &kp GRAVE &kp MINUS &kp EQUAL &trans   &kp C_MUTE  &kp C_VOL_UP  &kp C_VOL_DN  &trans  &kp SEMI &kp SQT
+   &trans &trans &kp BSLH  &kp LBRC  &kp RBRC  &trans   &trans      &trans        &kp COMMA     &kp DOT &kp FSLH &trans
                            &trans &trans &trans         &trans &trans &trans
                         >;
                 };
@@ -49,15 +49,15 @@
                 raise_layer {
                         label = "Raise";
 // -----------------------------------------------------------------------------------------
-// | F12  | F1  | F2  | F3  | F4  | F5  |   | F6  | F7  | F8  | F9  | F10 | F11  |
-// |      |     | CLR | BT0 | BT1 |     |   |     |     |  ↑  |     |     |      |
-// |      |     |     | BT2 | BT3 |     |   |     |  ←  |  ↓  |  →  |     |      |
-//                    |     |     |     |   |     |     |     |
+// | TAB  | F1  | F2  | F3  | F4  | F5  |   | F6  | F7  | F8  | F9  | F10 | F11  |
+// |      |     | CLR | BT0 | BT1 |     |   |     |     |  ↑  |     |     | F12  |
+// | CTRL |     |     | BT2 | BT3 |     |   |     |  ←  |  ↓  |  →  |     |      |
+//                    | ALT |     |     |   |     |     |     |
                         bindings = <
-   &kp F12 &kp F1 &kp F2     &kp F3       &kp F4       &kp F5   &kp F6 &kp F7   &kp F8   &kp F9    &kp F10 &kp F11
-   &trans  &trans &bt BT_CLR &bt BT_SEL 0 &bt BT_SEL 1 &trans   &trans &trans   &kp UP   &trans    &trans  &trans
-   &trans  &trans &trans     &bt BT_SEL 2 &bt BT_SEL 3 &trans   &trans &kp LEFT &kp DOWN &kp RIGHT &trans  &trans
-                             &trans       &trans       &trans   &trans &trans   &trans
+   &kp TAB   &kp F1 &kp F2     &kp F3       &kp F4       &kp F5   &kp F6 &kp F7   &kp F8   &kp F9    &kp F10 &kp F11
+   &trans    &trans &bt BT_CLR &bt BT_SEL 0 &bt BT_SEL 1 &trans   &trans &trans   &kp UP   &trans    &trans  &kp F12
+   &kp LCTRL &trans &trans     &bt BT_SEL 2 &bt BT_SEL 3 &trans   &trans &kp LEFT &kp DOWN &kp RIGHT &trans  &trans
+                           &kp LALT &trans &trans                 &trans &trans   &trans
                         >;
                 };
         };
