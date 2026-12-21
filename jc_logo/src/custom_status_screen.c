@@ -16,7 +16,7 @@
  * JC_INVERT:      1 si todo sale en negativo (fondo encendido).
  * ------------------------------------------------------------------------ */
 #define JC_ORIENTATION 1
-#define JC_INVERT 0
+#define JC_INVERT 1
 
 #include "jc_render.h"
 
