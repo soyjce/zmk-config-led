@@ -10,7 +10,7 @@
 #include <dt-bindings/zmk/rgb.h>
 
 &led_strip {
-    chain-length = <21>;
+    chain-length = <27>;
 };
 
 / {
@@ -36,14 +36,14 @@
                         label = "Lower";
 // -----------------------------------------------------------------------------------------
 // | RGB  |  1  |  2  |  3  |  4  |  5  |   |  6  |  7  |  8  |  9  |  0  | DEL  |
-// |      |     |     |     |     |     |   | MUTE| VOL+| VOL-|  `  |  -  |  =   |
-// |      |     |     |     |     |     |   |     |     |     |  \  |  {  |  }   |
+// | BRI+ | HUE |     |     |     |     |   | MUTE| VOL+| VOL-|  `  |  -  |  =   |
+// | BRI- | EFF |     |     |     |     |   |     |     |     |  \  |  {  |  }   |
 //                    |     |     |     |   |     |     |     |
                         bindings = <
-   &rgb_ug RGB_TOG &kp N1 &kp N2 &kp N3 &kp N4 &kp N5   &kp N6     &kp N7       &kp N8       &kp N9    &kp N0    &kp DEL
-   &trans          &trans &trans &trans &trans &trans   &kp C_MUTE &kp C_VOL_UP &kp C_VOL_DN &kp GRAVE &kp MINUS &kp EQUAL
-   &trans          &trans &trans &trans &trans &trans   &trans     &trans       &trans       &kp BSLH  &kp LBRC  &kp RBRC
-                                 &trans &trans &trans   &trans &trans &trans
+   &rgb_ug RGB_TOG &kp N1         &kp N2 &kp N3 &kp N4 &kp N5   &kp N6     &kp N7       &kp N8       &kp N9    &kp N0    &kp DEL
+   &rgb_ug RGB_BRI &rgb_ug RGB_HUI &trans &trans &trans &trans   &kp C_MUTE &kp C_VOL_UP &kp C_VOL_DN &kp GRAVE &kp MINUS &kp EQUAL
+   &rgb_ug RGB_BRD &rgb_ug RGB_EFF &trans &trans &trans &trans   &trans     &trans       &trans       &kp BSLH  &kp LBRC  &kp RBRC
+                                   &trans &trans &trans         &trans &trans &trans
                         >;
                 };
 
